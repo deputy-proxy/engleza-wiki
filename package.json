@@ -12,13 +12,13 @@
         "playwright:install:ci": "playwright install --with-deps chromium"
     },
     "devDependencies": {
-        "@axe-core/playwright": "^4.14.0",
+        "@axe-core/playwright": "^4.14.1",
         "@playwright/test": "^1.65.1",
         "@tailwindcss/vite": "^4.0.0",
         "concurrently": "^10.0.3",
         "laravel-vite-plugin": "^3.2",
         "tailwindcss": "^4.3.5",
-        "vite": "^8.0.0"
+        "vite": "^8.4.0"
     },
     "optionalDependencies": {
         "@laravel/multiplex": "^0.4.5"
